@@ -1,6 +1,43 @@
 The current version is :
-2,Wreckit,Fighting,Steel,50/50/0,None,None,None,Medium_Slow,78,138,112,60,80,50,518,101,"1_Pound,4_Double Kick,8_Rock Throw,15_Bullet Punch,21_Karate Chop,26_Mud Shot,33_Bulldoze,40_Submission,44_Rock Slide"
-
+{| class="wikitable"
+! style="text-align:left;"| Dex Number
+! Species
+! Primary Type
+! Secondary Type
+! Gender Ratio
+! Ability 1
+! Ability 2
+! Hidden Ability
+! Experience Type
+! Hit points
+! Attack
+! Defense
+! Sp. Attack
+! Sp. Defense
+! Speed
+! Stat Total
+! Base Exp
+!Level up Moves
+|-
+|2
+|Wreckit
+|Fighting
+|Steel
+|50/50/0
+|None
+|None
+|None
+|Medium_Slow
+|78
+|138
+|112
+|60
+|80
+|50
+|518
+|101
+|1_Pound,4_Double Kick,8_Rock Throw,15_Bullet Punch,21_Karate Chop,26_Mud Shot,33_Bulldoze,40_Submission,44_Rock Slide
+|}
 It does not include evolutions or a descriptions
 
 I'm suggesting moving to full JSON, which would look something like this :
