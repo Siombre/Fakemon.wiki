@@ -2,6 +2,7 @@
 **Swap Pokemon
 *Pokemon
 **Natures
+**EV gain
 
 * World
 ** Walk around the world
