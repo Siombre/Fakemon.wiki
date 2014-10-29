@@ -1,3 +1,5 @@
+POKEDEX COMPLETION: 29/151 (19.2%)
+
 *Intro
 **Start Screen
 **Professor Introduction to the Pokemon World
