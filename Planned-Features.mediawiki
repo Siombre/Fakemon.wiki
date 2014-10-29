@@ -5,9 +5,13 @@
 
 *Battle
 **Swap Pokemon
+
 *Pokemon
 **Natures
 **EV gain
+**Level up moves
+**Abilities
+**Gender
 
 * World
 ** Walk around the world
