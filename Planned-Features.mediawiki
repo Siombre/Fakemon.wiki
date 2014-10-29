@@ -1,9 +1,23 @@
+*Start Screens
+**Pokemon select
+**Name select
+**Splash Screens
+**Main title
+**Load Game
+**Save Game
+
 *Battle
 **Swap Pokemon
+**Less strict speed precedence (Higher speed usually, but not always, goes first)
+**Pokemon Sprites
+**Move Animations
+*Sound
+**Moves
+**Pokemon cries
+**Background music
 *Pokemon
 **Natures
 **EV gain
-
 * World
 ** Walk around the world
 **Trainers
