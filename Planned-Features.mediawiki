@@ -1,0 +1,17 @@
+*Battle
+**Swap Pokemon
+*Pokemon
+**Natures
+
+* World
+** Walk around the world
+**Trainers
+***Battle
+***Conversation
+****Conversation effects
+****Conditional Conversation
+**Random Encounters
+**Landscape
+***Obstacles
+***Buildings
+***Tall grass
