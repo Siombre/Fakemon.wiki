@@ -1,23 +1,14 @@
-*Start Screens
-**Pokemon select
-**Name select
-**Splash Screens
-**Main title
-**Load Game
-**Save Game
+*Intro
+**Start Screen
+**Professor Introduction to the Pokemon World
+**Player Name/Gender
 
 *Battle
 **Swap Pokemon
-**Less strict speed precedence (Higher speed usually, but not always, goes first)
-**Pokemon Sprites
-**Move Animations
-*Sound
-**Moves
-**Pokemon cries
-**Background music
 *Pokemon
 **Natures
 **EV gain
+
 * World
 ** Walk around the world
 **Trainers
@@ -25,8 +16,16 @@
 ***Conversation
 ****Conversation effects
 ****Conditional Conversation
-**Random Encounters
 **Landscape
-***Obstacles
-***Buildings
+***Obstacles (Trees)
 ***Tall grass
+**Wild Pokemon Encounters (Modified, more realistic wild pokemon encounters)
+***Capturing Wild Pokemon
+
+*Music
+**Start Screen Music
+**Route Theme
+**Wild Pokemon Theme
+**Trainer Battle Theme
+*Pokemon Cries
+
