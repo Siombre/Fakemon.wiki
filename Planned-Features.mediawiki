@@ -1,4 +1,4 @@
-POKEDEX COMPLETION: 29/151 (19.2%)
+POKEDEX COMPLETION (CSV): 29/151 (19.2%)
 
 *Intro
 **Start Screen
@@ -25,7 +25,8 @@ POKEDEX COMPLETION: 29/151 (19.2%)
 **Landscape
 ***Obstacles (Trees)
 ***Tall grass
-**Wild Pokemon Encounters (Modified, more realistic wild pokemon encounters)
+**Wild Pokemon Encounters
+***Pack generation
 ***Capturing Wild Pokemon
 
 *Music
