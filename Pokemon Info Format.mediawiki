@@ -47,7 +47,8 @@ I'm suggesting moving to full JSON, which would look something like this :
   "types": ["Fighting","Steel"],
   "description": "Wreckit wrecks it.",
   "base exp": 101,
-  "gender":[50,50,0]
+  "gender":[50,50,0],
+  "level type":"Fast"
   "stats" : {
     "Health": 78,
     "Attack": 138,
