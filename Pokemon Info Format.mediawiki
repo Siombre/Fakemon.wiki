@@ -41,14 +41,13 @@ The current version is :
 It does not include evolutions or a descriptions
 
 I'm suggesting moving to full JSON, which would look something like this :
-
 {
   "id": 2,
   "name": "Wreckit",
   "types": ["Fighting","Steel"],
   "description": "Wreckit wrecks it.",
-  "Base Exp": 101,
-  "Gender":[50,50,0]
+  "base exp": 101,
+  "gender":[50,50,0]
   "stats" : {
     "Health": 78,
     "Attack": 138,
@@ -90,6 +89,5 @@ I'm suggesting moving to full JSON, which would look something like this :
     }
   ]
 }
-
 
 Feel free to comment
