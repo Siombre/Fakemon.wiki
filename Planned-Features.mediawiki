@@ -17,7 +17,7 @@ POKEDEX COMPLETION (CSV): 29/151 (19.2%)
 
 * World
 ** Walk around the world
-**Trainers
+**Trainers (x2)
 ***Battle
 ***Conversation
 ****Conversation effects
@@ -25,6 +25,8 @@ POKEDEX COMPLETION (CSV): 29/151 (19.2%)
 **Landscape
 ***Obstacles (Trees)
 ***Tall grass
+***Water
+****Water Edge
 **Wild Pokemon Encounters
 ***Pack generation
 ***Capturing Wild Pokemon
