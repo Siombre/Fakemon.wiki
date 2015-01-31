@@ -11,7 +11,7 @@ POKEDEX COMPLETION (CSV): 29/151 (19.2%)
 *Pokemon
 **Natures
 **EV gain
-**Level up moves
+**<s>Level up moves</s>
 **Abilities
 **Gender
 
